@@ -1,6 +1,6 @@
 BBD Metagenome: Bin Quality
 ================
-Your Name
+Jahnavi pothuri
 2026-11-09
 
 <!--
