@@ -1,7 +1,7 @@
 BBD Metagenome: Binning
 ================
 Jahnavi Pothuri
-2026-11-06
+2026-11-09
 
 # Genome Binning using MetaBAT2
 
@@ -17,11 +17,17 @@ fucntional genes within the BBD microbial community.
 ## Background
 
 The flye assembly from the previous step produced contigs from nanopore
-sequencing reads obtained from the BBD microbial community. The original
-DNA sample contained multiple microbes, the assembled contigs may
-originate from different microbial species or strains. Genome binning is
-used to group that contigs that are likely to belong to the same
-microbial genome.
+sequencing reads obtained from the BBD microbial community.
+
+The original DNA sample contained multiple microbes, the assembled
+contigs may originate from different microbial species or strains.
+
+Genome binning is used to group that contigs that are likely to belong
+to the same microbial genome.
+
+MetaBAT2 is an automated metagenomic binning algorithm designed to
+reconstruct candidate microbial genomees from assembled metagenomic
+sequences (Kand et al., 2019).
 
 ## Methods
 
@@ -104,3 +110,10 @@ this analysis was to organise the assembled bbd-metagenome into genomic
 bins that could be investigated individually. These bins provide the
 input for the next stages, where CheckM is used to evaluate genome
 completeness and contamination.
+
+## Reference
+
+Kang, D. D., Li, F., Kirton, E., Thomas, A., Egan, R., An, H., & Wang,
+Z. (2019). MetaBAT 2: An adaptive binning algorithm for robust and
+efficient genome reconstruction from metagenome assemblies. PeerJ, 7,
+e7359. <https://doi.org/10.7717/peerj.7359>
