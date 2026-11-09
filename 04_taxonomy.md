@@ -24,7 +24,7 @@ Metagenomic assembly and binning allow DNA sequences from a microbial
 community to be grouped into microbial genomes. Genomic bins however, do
 not provide information about the taxonomic identities of the organisms.
 GTDB-Tk is a bioinformatics tool used to classify bacterial and archaeal
-genomes using the Genome Taxonomy database (GTDB).
+genomes using the Genome Taxonomy database (Chaumeil et al., 2020).
 
 ## Methods
 
@@ -184,3 +184,10 @@ bacterial lineages represented among the selected bins, including for
 Thus, these results contribute to understanding the microbial
 composition of the BBD community and provide taxonomic context for
 subsequent functional annotation and metabolic pathway analysis.
+
+## Reference
+
+Chaumeil, P.-A., Mussig, A. J., Hugenholtz, P., & Parks, D. H. (2020).
+GTDB-Tk: A toolkit to classify genomes with the Genome Taxonomy
+Database. Bioinformatics, 36(6), 1925–1927.
+<https://doi.org/10.1093/bioinformatics/btz848>
