@@ -1,7 +1,7 @@
 BBD Metagenome: Assembly
 ================
 Jahnavi Pothuri
-2026-11-05
+2026-11-09
 
 <!--
 Explain what this step does and why, and copy each command you ran into a
@@ -12,21 +12,23 @@ bash chunk. R chunks run from the top of the repository.
 
 ## Objective
 
-The objective of this step is to assemble the Oxford Nanopore
-Sequenecing reads from a black band disease (BBD) microbial community
-into longer contiguous DNA sequences (contigs) using flye. The assembled
-sequences would be used for genome binning and subsequent fucntional
-analysis.
+The objective of this step is to assemble the Oxford Nanopore Sequencing
+reads from a black band disease (BBD) microbial community into longer
+contiguous DNA sequences (contigs) using flye. The assembled sequences
+would be used for genome binning and subsequent functional analysis.
 
 ## Background
 
 The sequencing data is collected from BBD samples from infected
-*Acropora hyacinthus* colonies at Orpheus ISland in 2023. The DNA was
-sequenced using an Oxford Nanopore MinION sequencer. A subset of the
-sequencing data was provided for this workshop to reduce computational
-analysis. Flye was selected to assemble the nanopore sequencing reads.
-The metagenomic assembly mode was used as the sample contained microbial
-community DNA rather than a single organism.
+`Acropora hyacinthus` colonies at Orpheus ISland in 2023.
+
+The DNA was sequenced using an Oxford Nanopore MinION sequencer. A
+subset of the sequencing data was provided for this workshop to reduce
+computational analysis.
+
+Flye uses a repeat-graph-based approach to assemble long sequencing
+reads, enabling the reconstruction of genomic sequences from error-prone
+long read data (Kolmogorov et al., 2019).
 
 ## Methods
 
@@ -112,14 +114,15 @@ resulting assembled sequences provide the foundation for genome binning,
 where contigs are grouped into bins that may represent individual
 microbial genomes.
 
-## Output Files
+## Conclusion
 
-The main files associated with this step are: - ‘flye/run_flye_bbd.sh’ -
-Shell script used to submit the flye assembly job -
-‘flye/bbd/assembly.fasta’ - FASTA file containing the assembled
-contigs. - ‘flye/bbd/assembly_info.txt’ - Assembly information used
-during the subsequent binning step \## Conclusion This step established
-the metagenome assembly workflow for the BBD nanopore sequenecing
-dataset using flye. The assembled contigs form the basis for step 3 of
-the workshop, where MetaBAT2 is used to group sequences into genomic
-bins.
+This step established the metagenome assembly workflow for the BBD
+nanopore sequencing dataset using flye. The assembled contigs form the
+basis for step 3 of the workshop, where MetaBAT2 is used to group
+sequences into genomic bins.
+
+## Reference
+
+Kolmogorov, M., Yuan, J., Lin, Y., & Pevzner, P. A. (2019). Assembly of
+long, error-prone reads using repeat graphs. Nature Biotechnology, 37,
+540–546. <https://doi.org/10.1038/s41587-019-0072-8>
