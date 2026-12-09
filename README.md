@@ -1,19 +1,24 @@
 # The Metagenome of Black Band Disease
 
-<!--
-This README is the front page of your repository on GitHub. Replace this
-template text with your own introduction. A few sentences is enough: what
-the data are, what you did with them and what you found.
--->
+## Author: Jahnavi Pothuri
+## Program: Master of Marine Biology
+## Institution: James Cook University
+## Subject: MB5370 - Techniques in Marine Science 1
+## Module: Marine Genomics - Workshop 4
+
+# PROJECT OVERVIEW
+
+This repository documents the metagenomic analysis of Black Band Disease (BBD) affecting the reef-building coral *Acropora hyacinthus*. the project applies bioinformatics techniques to Nanopore sequencing data to investigate microbial genomic composition and functional potential within a coral disease-associated microbial community.
+
+The analytical workflow integrates genome assembly, genome binning, quality assessment, taxonomic classification, gene annotation and metabolic pathway reconstruction. Each analytical stages are documented using R Markdown, supporting transparency, reproducibility and scientific interpretation.
+
 
 Assembly, binning and functional analysis of a nanopore metagenome from black band disease (BBD) on the coral *Acropora hyacinthus*, done for [Workshop 4](https://mb5370.bioinformatics.guide/workshop4.html) of the MB5370 Marine Genomics module.
 
-## Analysis
+# ANALYSIS 
 
-<!--
 Each link opens the knitted version of one RMarkdown file. Knit each .Rmd,
 then add both the .md file and its _files folder (if there is one) to git.
--->
 
 1. [Assembly](01_assembly.md)
 2. [Binning](02_binning.md)
@@ -22,7 +27,7 @@ then add both the .md file and its _files folder (if there is one) to git.
 5. [Gene annotation](05_gene_annotation.md)
 6. [Metabolic pathways](06_metabolic_pathways.md)
 
-## Repository layout
+# REPOSITORY LAYOUT
 
 Each step has a numbered RMarkdown file at the top of the repository and a folder where its commands are run.
 
@@ -53,3 +58,24 @@ Notes on working in this repository (you can delete this once you've read it):
   folder. Reads, assemblies and bins are far too big for git. Never use
   git add -f to get around this.
 -->
+
+# TECHNICAL SKILLS DEVELOPED
+
+## 1. Long-read metagenomic assembly using Flye
+## 2. Metagenome-assembled genome (MAG) recovery using MetaBAT2
+## 3. Genome completeness and contamination assessment using CheckM
+## 4. Microbial taxonomic classification using GTDM-Tk
+## 5. Gene prediction and functional annotation using Prokka
+## 6. Metabolic pathway reconstruction using MinPath
+## High-performance computing (HPC), Linux command-line tools and SLURM job submission.
+## Reproducible scientific documentation using R Markdown and GitHub.
+
+# RESEARCH RELEVANCE
+
+This project strengthened my understanding of how genomic and bioinformatics approaches can complement traditional marine eecological research. Investigating microbial community composition and functional potential provides opportunities to explore coral disease processes, microbial interactions and reef ecosystem health.
+
+The repository forms part of my postgraduate Marine Science ePortfolio and demonstrates the integration of computational biology, marine ecology and reproducible research parctices.
+
+# ACKNOWLEDGEMENTS
+
+This project was completed as part of the Marine Genomics module. The original workshop framework, teaching resources and repository template were provided through the subject. 
